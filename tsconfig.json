@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    /* Base behavior */
+    "target": "es2024",
+    "module": "commonjs",
+
+    /* Important for Express/Node */
+    "moduleResolution": "node",
+    "types": ["node", "express"],
+
+    /* Directory structure */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Smooth imports like: import x from "pkg" */
+    "esModuleInterop": true,
+
+    /* Enable source maps */
+    "sourceMap": true,
+
+    /* Modern strict options (you already had these) */
+    "strict": true,
+    "verbatimModuleSyntax": false,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+
+    /* Optional but helpful for cleaner imports */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}

@@ -1,0 +1,7 @@
+npm init -y
+
+npm install express cors dotenv
+
+npm install --save-dev typescript ts-node ts-node-dev nodemon @types/node @types/express @types/cors
+
+npx tsc --init
