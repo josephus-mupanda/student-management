@@ -1,0 +1,1 @@
+{"students":[{"id":"1","name":"Josephus","age":23,"isActive":true,"createdAt":"2025-12-10T01:53:49.953Z"}],"attendances":[{"id":"1","studentId":"1","status":"present","createdAt":"2025-12-10T05:50:33.291Z"},{"id":"2","studentId":"1","status":"excused","reason":"sick","createdAt":"2025-12-10T06:26:36.690Z"}]}
